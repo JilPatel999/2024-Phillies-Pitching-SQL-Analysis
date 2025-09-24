@@ -5,7 +5,12 @@ This mini-project explores the **2024 Philadelphia Phillies pitching performance
 - [Baseball Savant Statcast Search](https://baseballsavant.mlb.com/statcast_search) – advanced pitch-by-pitch tracking  
 - [Baseball Reference](https://www.baseball-reference.com/teams/PHI/2024.shtml) – standard team pitching stats  
 
-The raw data was **cleaned and pre-processed in Excel** before being imported into **SQL Workbench**, where exploratory and analytical queries were performed.  
+The raw data was **cleaned and pre-processed in Excel** before being imported into **SQL Workbench**, where exploratory and analytical queries were performed. 
+
+---
+
+## 🧠 About / Repo Description 
+SQL-based analysis of the 2024 Philadelphia Phillies pitching staff. Data sourced from Baseball Savant and Baseball Reference, cleaned in Excel, and explored with SQL Workbench queries to uncover trends in pitch usage, at-bat outcomes, and player performance.
 
 ---
 
@@ -78,11 +83,6 @@ limit 5;
 - Expand to **multi-year Phillies pitching trends**  
 - Compare **starting vs bullpen effectiveness** across MLB teams  
 - Visualization with Tableau or Python (matplotlib)  
-
----
-
-## 🧠 About / Repo Description 
-SQL-based analysis of the 2024 Philadelphia Phillies pitching staff. Data sourced from Baseball Savant and Baseball Reference, cleaned in Excel, and explored with SQL Workbench queries to uncover trends in pitch usage, at-bat outcomes, and player performance.
 
 ---
 
